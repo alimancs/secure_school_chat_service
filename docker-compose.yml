@@ -1,0 +1,30 @@
+services:
+  postgres:
+    image: postgres:18
+    container_name: flexi-secure-chat-postgres
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: secret
+      POSTGRES_DB: flexi-secure-chat-service
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql
+
+  pgadmin:
+    image: dpage/pgadmin4:9.13
+    container_name: flexi-secure-chat-pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@flexisecurechat.com
+      PGADMIN_DEFAULT_PASSWORD: password
+      PGADMIN_LISTEN_PORT: 5050
+    ports:
+      - "5050:5050"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    depends_on:
+      - postgres
+
+volumes:
+  postgres_data:
+  pgadmin_data:
