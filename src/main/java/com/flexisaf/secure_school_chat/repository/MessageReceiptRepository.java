@@ -20,4 +20,7 @@ public interface MessageReceiptRepository extends JpaRepository<MessageReceipt, 
             UUID messageId, UUID accountId);
 
     boolean existsByMessage_IdAndRecipient_Id(UUID messageId, UUID accountId);
+
+    long countByRecipient_IdAndMessage_Conversation_IdAndStatusNot(
+            UUID accountId, UUID conversationId, ReceiptStatus status);
 }

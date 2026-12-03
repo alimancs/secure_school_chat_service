@@ -13,5 +13,7 @@ public interface MessageAttachmentRepository extends JpaRepository<MessageAttach
 
     Optional<MessageAttachment> findByIdAndMessage_Id(UUID attachmentId, UUID messageId);
 
+    Optional<MessageAttachment> findByIdAndUploader_Id(UUID attachmentId, UUID uploaderId);
+
     boolean existsByMessage_Id(UUID messageId);
 }

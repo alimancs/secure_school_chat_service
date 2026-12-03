@@ -14,7 +14,13 @@ public interface UserRoleRepository extends JpaRepository<UserRole, UUID> {
 
     List<UserRole> findAllByUser_IdAndRole_Id(UUID accountId, UUID roleId);
 
+    List<UserRole> findAllByRole_Name(String roleName);
+
     boolean existsByUser_IdAndRole_Id(UUID accountId, UUID roleId);
+
+    boolean existsByRole_Id(UUID roleId);
+
+    long countByRole_Id(UUID roleId);
 
     void deleteByUser_IdAndRole_Id(UUID accountId, UUID roleId);
 }

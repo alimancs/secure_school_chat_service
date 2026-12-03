@@ -18,6 +18,8 @@ public class MessageReceipt {
     @Column(nullable=true)
     private Instant readAt;
 
+    @Enumerated(EnumType.STRING)
+    @Column(nullable=false)
     private ReceiptStatus status = ReceiptStatus.SENT;
 
     @ManyToOne(fetch=FetchType.LAZY, optional=false)

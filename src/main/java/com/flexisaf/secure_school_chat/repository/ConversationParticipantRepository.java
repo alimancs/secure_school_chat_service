@@ -16,6 +16,8 @@ public interface ConversationParticipantRepository
     Page<ConversationParticipant> findAllByConversation_Id(
             UUID conversationId, Pageable pageable);
 
+    List<ConversationParticipant> findAllByConversation_IdOrderByCreatedAtAsc(UUID conversationId);
+
     List<ConversationParticipant> findAllByConversation_IdAndUser_Id(
             UUID conversationId, UUID accountId);
 

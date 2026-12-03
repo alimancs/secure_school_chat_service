@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.flexisaf.secure_school_chat.RosterRoutingIntegrationTests" time="3.561" tests="5" errors="0" skipped="0" failures="0" flakes="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/aerleeeee/Desktop/secure_school_chat_service/target/test-classes:/home/aerleeeee/Desktop/secure_school_chat_service/target/classes:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-webmvc/4.2.0/spring-boot-starter-webmvc-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter/4.2.0/spring-boot-starter-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-logging/4.2.0/spring-boot-starter-logging-4.2.0.jar:/home/aerleeeee/.m2/repository/ch/qos/logback/logback-classic/1.6.6/logback-classic-1.6.6.jar:/home/aerleeeee/.m2/repository/ch/qos/logback/logback-core/1.6.6/logback-core-1.6.6.jar:/home/aerleeeee/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.26.1/log4j-to-slf4j-2.26.1.jar:/home/aerleeeee/.m2/repository/org/apache/logging/log4j/log4j-api/2.26.1/log4j-api-2.26.1.jar:/home/aerleeeee/.m2/repository/org/slf4j/jul-to-slf4j/2.0.20/jul-to-slf4j-2.0.20.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/4.2.0/spring-boot-autoconfigure-4.2.0.jar:/home/aerleeeee/.m2/repository/jakarta/annotation/jakarta.annotation-api/3.0.0/jakarta.annotation-api-3.0.0.jar:/home/aerleeeee/.m2/repository/org/yaml/snakeyaml/2.7/snakeyaml-2.7.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-jackson/4.2.0/spring-boot-starter-jackson-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-jackson/4.2.0/spring-boot-jackson-4.2.0.jar:/home/aerleeeee/.m2/repository/tools/jackson/core/jackson-databind/3.1.8/jackson-databind-3.1.8.jar:/home/aerleeeee/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar:/home/aerleeeee/.m2/repository/tools/jackson/core/jackson-core/3.1.8/jackson-core-3.1.8.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/4.2.0/spring-boot-starter-tomcat-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat-runtime/4.2.0/spring-boot-starter-tomcat-runtime-4.2.0.jar:/home/aerleeeee/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/11.0.27/tomcat-embed-core-11.0.27.jar:/home/aerleeeee/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/11.0.27/tomcat-embed-websocket-11.0.27.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-tomcat/4.2.0/spring-boot-tomcat-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-http-converter/4.2.0/spring-boot-http-converter-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot/4.2.0/spring-boot-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-context/7.1.0/spring-context-7.1.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-web/7.1.0/spring-web-7.1.0.jar:/home/aerleeeee/.m2/repository/io/micrometer/micrometer-observation/1.18.0/micrometer-observation-1.18.0.jar:/home/aerleeeee/.m2/repository/io/micrometer/micrometer-commons/1.18.0/micrometer-commons-1.18.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-webmvc/4.2.0/spring-boot-webmvc-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-servlet/4.2.0/spring-boot-servlet-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-webmvc/7.1.0/spring-webmvc-7.1.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-expression/7.1.0/spring-expression-7.1.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/4.2.0/spring-boot-starter-data-jpa-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/4.2.0/spring-boot-starter-jdbc-4.2.0.jar:/home/aerleeeee/.m2/repository/com/zaxxer/HikariCP/7.1.0/HikariCP-7.1.0.jar:/home/aerleeeee/.m2/repository/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-data-jpa/4.2.0/spring-boot-data-jpa-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-data-commons/4.2.0/spring-boot-data-commons-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-persistence/4.2.0/spring-boot-persistence-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/data/spring-data-commons/4.2.0/spring-data-commons-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-hibernate/4.2.0/spring-boot-hibernate-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-jpa/4.2.0/spring-boot-jpa-4.2.0.jar:/home/aerleeeee/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.2.0/jakarta.persistence-api-3.2.0.jar:/home/aerleeeee/.m2/repository/org/hibernate/orm/hibernate-core/7.4.15.Final/hibernate-core-7.4.15.Final.jar:/home/aerleeeee/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/home/aerleeeee/.m2/repository/org/hibernate/models/hibernate-models/1.1.2/hibernate-models-1.1.2.jar:/home/aerleeeee/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.9/jaxb-runtime-4.0.9.jar:/home/aerleeeee/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.9/jaxb-core-4.0.9.jar:/home/aerleeeee/.m2/repository/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.jar:/home/aerleeeee/.m2/repository/org/glassfish/jaxb/txw2/4.0.9/txw2-4.0.9.jar:/home/aerleeeee/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/home/aerleeeee/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-orm/7.1.0/spring-orm-7.1.0.jar:/home/aerleeeee/.m2/repository/org/springframework/data/spring-data-jpa/4.2.0/spring-data-jpa-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-tx/7.1.0/spring-tx-7.1.0.jar:/home/aerleeeee/.m2/repository/org/antlr/antlr4-runtime/4.13.2/antlr4-runtime-4.13.2.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-aspects/7.1.0/spring-aspects-7.1.0.jar:/home/aerleeeee/.m2/repository/org/aspectj/aspectjweaver/1.9.27/aspectjweaver-1.9.27.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-jdbc/4.2.0/spring-boot-jdbc-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-sql/4.2.0/spring-boot-sql-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-transaction/4.2.0/spring-boot-transaction-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-jdbc/7.1.0/spring-jdbc-7.1.0.jar:/home/aerleeeee/.m2/repository/org/postgresql/postgresql/42.7.14/postgresql-42.7.14.jar:/home/aerleeeee/.m2/repository/org/checkerframework/checker-qual/3.55.1/checker-qual-3.55.1.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-webmvc-test/4.2.0/spring-boot-starter-webmvc-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-jackson-test/4.2.0/spring-boot-starter-jackson-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-test/4.2.0/spring-boot-starter-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-test/4.2.0/spring-boot-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/4.2.0/spring-boot-test-autoconfigure-4.2.0.jar:/home/aerleeeee/.m2/repository/com/jayway/jsonpath/json-path/3.0.0/json-path-3.0.0.jar:/home/aerleeeee/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.5/jakarta.xml.bind-api-4.0.5.jar:/home/aerleeeee/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/home/aerleeeee/.m2/repository/net/minidev/json-smart/2.6.1/json-smart-2.6.1.jar:/home/aerleeeee/.m2/repository/net/minidev/accessors-smart/2.6.1/accessors-smart-2.6.1.jar:/home/aerleeeee/.m2/repository/org/ow2/asm/asm/9.11.1/asm-9.11.1.jar:/home/aerleeeee/.m2/repository/org/assertj/assertj-core/3.27.7/assertj-core-3.27.7.jar:/home/aerleeeee/.m2/repository/net/bytebuddy/byte-buddy/1.18.17/byte-buddy-1.18.17.jar:/home/aerleeeee/.m2/repository/org/awaitility/awaitility/4.3.0/awaitility-4.3.0.jar:/home/aerleeeee/.m2/repository/org/hamcrest/hamcrest/3.0/hamcrest-3.0.jar:/home/aerleeeee/.m2/repository/org/junit/jupiter/junit-jupiter/6.1.3/junit-jupiter-6.1.3.jar:/home/aerleeeee/.m2/repository/org/junit/jupiter/junit-jupiter-api/6.1.3/junit-jupiter-api-6.1.3.jar:/home/aerleeeee/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/aerleeeee/.m2/repository/org/junit/platform/junit-platform-commons/6.1.3/junit-platform-commons-6.1.3.jar:/home/aerleeeee/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/aerleeeee/.m2/repository/org/junit/jupiter/junit-jupiter-params/6.1.3/junit-jupiter-params-6.1.3.jar:/home/aerleeeee/.m2/repository/org/junit/jupiter/junit-jupiter-engine/6.1.3/junit-jupiter-engine-6.1.3.jar:/home/aerleeeee/.m2/repository/org/junit/platform/junit-platform-engine/6.1.3/junit-platform-engine-6.1.3.jar:/home/aerleeeee/.m2/repository/org/mockito/mockito-core/5.24.0/mockito-core-5.24.0.jar:/home/aerleeeee/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.17/byte-buddy-agent-1.18.17.jar:/home/aerleeeee/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/aerleeeee/.m2/repository/org/mockito/mockito-junit-jupiter/5.24.0/mockito-junit-jupiter-5.24.0.jar:/home/aerleeeee/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/home/aerleeeee/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-core/7.1.0/spring-core-7.1.0.jar:/home/aerleeeee/.m2/repository/commons-logging/commons-logging/1.4.0/commons-logging-1.4.0.jar:/home/aerleeeee/.m2/repository/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-test/7.1.0/spring-test-7.1.0.jar:/home/aerleeeee/.m2/repository/org/xmlunit/xmlunit-core/2.14.0/xmlunit-core-2.14.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-webmvc-test/4.2.0/spring-boot-webmvc-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-web-server/4.2.0/spring-boot-web-server-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-resttestclient/4.2.0/spring-boot-resttestclient-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa-test/4.2.0/spring-boot-starter-data-jpa-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc-test/4.2.0/spring-boot-starter-jdbc-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-jdbc-test/4.2.0/spring-boot-jdbc-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-data-jpa-test/4.2.0/spring-boot-data-jpa-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-jpa-test/4.2.0/spring-boot-jpa-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-security/4.2.0/spring-boot-starter-security-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-security/4.2.0/spring-boot-security-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/security/spring-security-config/7.2.0/spring-security-config-7.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/security/spring-security-core/7.2.0/spring-security-core-7.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/security/spring-security-crypto/7.2.0/spring-security-crypto-7.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/security/spring-security-web/7.2.0/spring-security-web-7.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-aop/7.1.0/spring-aop-7.1.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-beans/7.1.0/spring-beans-7.1.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-validation/4.2.0/spring-boot-starter-validation-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-validation/4.2.0/spring-boot-validation-4.2.0.jar:/home/aerleeeee/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/11.0.27/tomcat-embed-el-11.0.27.jar:/home/aerleeeee/.m2/repository/org/hibernate/validator/hibernate-validator/9.1.6.Final/hibernate-validator-9.1.6.Final.jar:/home/aerleeeee/.m2/repository/jakarta/validation/jakarta.validation-api/3.1.1/jakarta.validation-api-3.1.1.jar:/home/aerleeeee/.m2/repository/org/jboss/logging/jboss-logging/3.6.3.Final/jboss-logging-3.6.3.Final.jar:/home/aerleeeee/.m2/repository/com/fasterxml/classmate/1.8.0/classmate-1.8.0.jar"/>
+    <property name="java.vm.vendor" value="Ubuntu"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://ubuntu.com/"/>
+    <property name="user.timezone" value="Africa/Lagos"/>
+    <property name="org.jboss.logging.provider" value="slf4j"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="APPLICATION_NAME" value="secure_school_chat"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/home/aerleeeee/Desktop/secure_school_chat_service/target/surefire/surefirebooter-20261203133444982_3.jar /home/aerleeeee/Desktop/secure_school_chat_service/target/surefire 2026-12-03T13-34-44_627-jvmRun1 surefire-20261203133444982_1tmp surefire_0-20261203133444982_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/aerleeeee/Desktop/secure_school_chat_service/target/test-classes:/home/aerleeeee/Desktop/secure_school_chat_service/target/classes:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-webmvc/4.2.0/spring-boot-starter-webmvc-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter/4.2.0/spring-boot-starter-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-logging/4.2.0/spring-boot-starter-logging-4.2.0.jar:/home/aerleeeee/.m2/repository/ch/qos/logback/logback-classic/1.6.6/logback-classic-1.6.6.jar:/home/aerleeeee/.m2/repository/ch/qos/logback/logback-core/1.6.6/logback-core-1.6.6.jar:/home/aerleeeee/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.26.1/log4j-to-slf4j-2.26.1.jar:/home/aerleeeee/.m2/repository/org/apache/logging/log4j/log4j-api/2.26.1/log4j-api-2.26.1.jar:/home/aerleeeee/.m2/repository/org/slf4j/jul-to-slf4j/2.0.20/jul-to-slf4j-2.0.20.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/4.2.0/spring-boot-autoconfigure-4.2.0.jar:/home/aerleeeee/.m2/repository/jakarta/annotation/jakarta.annotation-api/3.0.0/jakarta.annotation-api-3.0.0.jar:/home/aerleeeee/.m2/repository/org/yaml/snakeyaml/2.7/snakeyaml-2.7.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-jackson/4.2.0/spring-boot-starter-jackson-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-jackson/4.2.0/spring-boot-jackson-4.2.0.jar:/home/aerleeeee/.m2/repository/tools/jackson/core/jackson-databind/3.1.8/jackson-databind-3.1.8.jar:/home/aerleeeee/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar:/home/aerleeeee/.m2/repository/tools/jackson/core/jackson-core/3.1.8/jackson-core-3.1.8.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/4.2.0/spring-boot-starter-tomcat-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat-runtime/4.2.0/spring-boot-starter-tomcat-runtime-4.2.0.jar:/home/aerleeeee/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/11.0.27/tomcat-embed-core-11.0.27.jar:/home/aerleeeee/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/11.0.27/tomcat-embed-websocket-11.0.27.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-tomcat/4.2.0/spring-boot-tomcat-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-http-converter/4.2.0/spring-boot-http-converter-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot/4.2.0/spring-boot-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-context/7.1.0/spring-context-7.1.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-web/7.1.0/spring-web-7.1.0.jar:/home/aerleeeee/.m2/repository/io/micrometer/micrometer-observation/1.18.0/micrometer-observation-1.18.0.jar:/home/aerleeeee/.m2/repository/io/micrometer/micrometer-commons/1.18.0/micrometer-commons-1.18.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-webmvc/4.2.0/spring-boot-webmvc-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-servlet/4.2.0/spring-boot-servlet-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-webmvc/7.1.0/spring-webmvc-7.1.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-expression/7.1.0/spring-expression-7.1.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/4.2.0/spring-boot-starter-data-jpa-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/4.2.0/spring-boot-starter-jdbc-4.2.0.jar:/home/aerleeeee/.m2/repository/com/zaxxer/HikariCP/7.1.0/HikariCP-7.1.0.jar:/home/aerleeeee/.m2/repository/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-data-jpa/4.2.0/spring-boot-data-jpa-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-data-commons/4.2.0/spring-boot-data-commons-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-persistence/4.2.0/spring-boot-persistence-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/data/spring-data-commons/4.2.0/spring-data-commons-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-hibernate/4.2.0/spring-boot-hibernate-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-jpa/4.2.0/spring-boot-jpa-4.2.0.jar:/home/aerleeeee/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.2.0/jakarta.persistence-api-3.2.0.jar:/home/aerleeeee/.m2/repository/org/hibernate/orm/hibernate-core/7.4.15.Final/hibernate-core-7.4.15.Final.jar:/home/aerleeeee/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/home/aerleeeee/.m2/repository/org/hibernate/models/hibernate-models/1.1.2/hibernate-models-1.1.2.jar:/home/aerleeeee/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.9/jaxb-runtime-4.0.9.jar:/home/aerleeeee/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.9/jaxb-core-4.0.9.jar:/home/aerleeeee/.m2/repository/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.jar:/home/aerleeeee/.m2/repository/org/glassfish/jaxb/txw2/4.0.9/txw2-4.0.9.jar:/home/aerleeeee/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/home/aerleeeee/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-orm/7.1.0/spring-orm-7.1.0.jar:/home/aerleeeee/.m2/repository/org/springframework/data/spring-data-jpa/4.2.0/spring-data-jpa-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-tx/7.1.0/spring-tx-7.1.0.jar:/home/aerleeeee/.m2/repository/org/antlr/antlr4-runtime/4.13.2/antlr4-runtime-4.13.2.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-aspects/7.1.0/spring-aspects-7.1.0.jar:/home/aerleeeee/.m2/repository/org/aspectj/aspectjweaver/1.9.27/aspectjweaver-1.9.27.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-jdbc/4.2.0/spring-boot-jdbc-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-sql/4.2.0/spring-boot-sql-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-transaction/4.2.0/spring-boot-transaction-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-jdbc/7.1.0/spring-jdbc-7.1.0.jar:/home/aerleeeee/.m2/repository/org/postgresql/postgresql/42.7.14/postgresql-42.7.14.jar:/home/aerleeeee/.m2/repository/org/checkerframework/checker-qual/3.55.1/checker-qual-3.55.1.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-webmvc-test/4.2.0/spring-boot-starter-webmvc-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-jackson-test/4.2.0/spring-boot-starter-jackson-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-test/4.2.0/spring-boot-starter-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-test/4.2.0/spring-boot-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/4.2.0/spring-boot-test-autoconfigure-4.2.0.jar:/home/aerleeeee/.m2/repository/com/jayway/jsonpath/json-path/3.0.0/json-path-3.0.0.jar:/home/aerleeeee/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.5/jakarta.xml.bind-api-4.0.5.jar:/home/aerleeeee/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/home/aerleeeee/.m2/repository/net/minidev/json-smart/2.6.1/json-smart-2.6.1.jar:/home/aerleeeee/.m2/repository/net/minidev/accessors-smart/2.6.1/accessors-smart-2.6.1.jar:/home/aerleeeee/.m2/repository/org/ow2/asm/asm/9.11.1/asm-9.11.1.jar:/home/aerleeeee/.m2/repository/org/assertj/assertj-core/3.27.7/assertj-core-3.27.7.jar:/home/aerleeeee/.m2/repository/net/bytebuddy/byte-buddy/1.18.17/byte-buddy-1.18.17.jar:/home/aerleeeee/.m2/repository/org/awaitility/awaitility/4.3.0/awaitility-4.3.0.jar:/home/aerleeeee/.m2/repository/org/hamcrest/hamcrest/3.0/hamcrest-3.0.jar:/home/aerleeeee/.m2/repository/org/junit/jupiter/junit-jupiter/6.1.3/junit-jupiter-6.1.3.jar:/home/aerleeeee/.m2/repository/org/junit/jupiter/junit-jupiter-api/6.1.3/junit-jupiter-api-6.1.3.jar:/home/aerleeeee/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/aerleeeee/.m2/repository/org/junit/platform/junit-platform-commons/6.1.3/junit-platform-commons-6.1.3.jar:/home/aerleeeee/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/aerleeeee/.m2/repository/org/junit/jupiter/junit-jupiter-params/6.1.3/junit-jupiter-params-6.1.3.jar:/home/aerleeeee/.m2/repository/org/junit/jupiter/junit-jupiter-engine/6.1.3/junit-jupiter-engine-6.1.3.jar:/home/aerleeeee/.m2/repository/org/junit/platform/junit-platform-engine/6.1.3/junit-platform-engine-6.1.3.jar:/home/aerleeeee/.m2/repository/org/mockito/mockito-core/5.24.0/mockito-core-5.24.0.jar:/home/aerleeeee/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.17/byte-buddy-agent-1.18.17.jar:/home/aerleeeee/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/aerleeeee/.m2/repository/org/mockito/mockito-junit-jupiter/5.24.0/mockito-junit-jupiter-5.24.0.jar:/home/aerleeeee/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/home/aerleeeee/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-core/7.1.0/spring-core-7.1.0.jar:/home/aerleeeee/.m2/repository/commons-logging/commons-logging/1.4.0/commons-logging-1.4.0.jar:/home/aerleeeee/.m2/repository/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-test/7.1.0/spring-test-7.1.0.jar:/home/aerleeeee/.m2/repository/org/xmlunit/xmlunit-core/2.14.0/xmlunit-core-2.14.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-webmvc-test/4.2.0/spring-boot-webmvc-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-web-server/4.2.0/spring-boot-web-server-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-resttestclient/4.2.0/spring-boot-resttestclient-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa-test/4.2.0/spring-boot-starter-data-jpa-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc-test/4.2.0/spring-boot-starter-jdbc-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-jdbc-test/4.2.0/spring-boot-jdbc-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-data-jpa-test/4.2.0/spring-boot-data-jpa-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-jpa-test/4.2.0/spring-boot-jpa-test-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-security/4.2.0/spring-boot-starter-security-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-security/4.2.0/spring-boot-security-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/security/spring-security-config/7.2.0/spring-security-config-7.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/security/spring-security-core/7.2.0/spring-security-core-7.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/security/spring-security-crypto/7.2.0/spring-security-crypto-7.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/security/spring-security-web/7.2.0/spring-security-web-7.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-aop/7.1.0/spring-aop-7.1.0.jar:/home/aerleeeee/.m2/repository/org/springframework/spring-beans/7.1.0/spring-beans-7.1.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-starter-validation/4.2.0/spring-boot-starter-validation-4.2.0.jar:/home/aerleeeee/.m2/repository/org/springframework/boot/spring-boot-validation/4.2.0/spring-boot-validation-4.2.0.jar:/home/aerleeeee/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/11.0.27/tomcat-embed-el-11.0.27.jar:/home/aerleeeee/.m2/repository/org/hibernate/validator/hibernate-validator/9.1.6.Final/hibernate-validator-9.1.6.Final.jar:/home/aerleeeee/.m2/repository/jakarta/validation/jakarta.validation-api/3.1.1/jakarta.validation-api-3.1.1.jar:/home/aerleeeee/.m2/repository/org/jboss/logging/jboss-logging/3.6.3.Final/jboss-logging-3.6.3.Final.jar:/home/aerleeeee/.m2/repository/com/fasterxml/classmate/1.8.0/classmate-1.8.0.jar"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/aerleeeee"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="/usr/lib/jvm/java-17-openjdk-amd64"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/aerleeeee/Desktop/secure_school_chat_service"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="UTF-8"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="surefire.real.class.path" value="/home/aerleeeee/Desktop/secure_school_chat_service/target/surefire/surefirebooter-20261203133444982_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.21.1+2-1-26.04.1-Ubuntu"/>
+    <property name="user.name" value="aerleeeee"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="7.0.0-44-generic"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/aerleeeee/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-17"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="com.zaxxer.hikari.pool_number" value="1"/>
+    <property name="java.version" value="17.0.21.1"/>
+    <property name="user.dir" value="/home/aerleeeee/Desktop/secure_school_chat_service"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="152573"/>
+    <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Ubuntu"/>
+    <property name="java.vm.version" value="17.0.21.1+2-1-26.04.1-Ubuntu"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+    <property name="LOGGED_APPLICATION_NAME" value="[secure_school_chat] "/>
+  </properties>
+  <testcase name="sendingDirectMessageIsDeniedAfterStudentLeavesClass" classname="com.flexisaf.secure_school_chat.RosterRoutingIntegrationTests" time="0.701">
+    <system-out><![CDATA[2026-12-03T13:35:20.070+01:00  INFO 152573 --- [secure_school_chat] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.flexisaf.secure_school_chat.RosterRoutingIntegrationTests]: RosterRoutingIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:35:20.088+01:00  INFO 152573 --- [secure_school_chat] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.flexisaf.secure_school_chat.SecureSchoolChatApplication for test class com.flexisaf.secure_school_chat.RosterRoutingIntegrationTests
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select r1_0.id,r1_0.name from role.roles r1_0 where r1_0.id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select r1_0.id,r1_0.name from role.roles r1_0 where r1_0.id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select c1_0.id,c1_0.archived_at,c1_0.created_at,c1_0.direct_key,c1_0.title,c1_0.type from conversation.conversations c1_0 where c1_0.direct_key=? and c1_0.type=?
+Hibernate: insert into conversation.conversations (archived_at,created_at,direct_key,title,type,id) values (?,?,?,?,?,?)
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: insert into conversationparticipant.conversationparticipants (conversation_id,created_at,role,user_id,id) values (?,?,?,?,?)
+Hibernate: insert into conversationparticipant.conversationparticipants (conversation_id,created_at,role,user_id,id) values (?,?,?,?,?)
+Hibernate: select cp1_0.id,cp1_0.conversation_id,cp1_0.created_at,cp1_0.role,cp1_0.user_id from conversationparticipant.conversationparticipants cp1_0 where cp1_0.conversation_id=? order by cp1_0.created_at
+Hibernate: select sc1_0.id,sc1_0.active,sc1_0.created_at,sc1_0.name,sc1_0.term from schoolclass.schoolclasses sc1_0 where sc1_0.name=? and sc1_0.term=?
+Hibernate: select cm1_0.id,cm1_0.created_at,cm1_0.role,cm1_0.class_id,cm1_0.user_id from classmembership.classmemberships cm1_0 where cm1_0.class_id=? and cm1_0.user_id=?
+Hibernate: select cp1_0.id from conversationparticipant.conversationparticipants cp1_0 where cp1_0.conversation_id=? and cp1_0.user_id=? fetch first ? rows only
+Hibernate: select cp1_0.id,cp1_0.conversation_id,cp1_0.created_at,cp1_0.role,cp1_0.user_id from conversationparticipant.conversationparticipants cp1_0 where cp1_0.conversation_id=? order by cp1_0.created_at
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: delete from classmembership.classmemberships where id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+2026-12-03T13:35:20.794+01:00  WARN 152573 --- [secure_school_chat] [           main] c.f.s.exception.GlobalExceptionHandler   : Direct message denied: NO_ROSTER_RELATIONSHIP
+]]></system-out>
+  </testcase>
+  <testcase name="nonAdminReceivesForbiddenFromRosterEndpoint" classname="com.flexisaf.secure_school_chat.RosterRoutingIntegrationTests" time="0.04">
+    <system-out><![CDATA[Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select r1_0.id,r1_0.name from role.roles r1_0 where r1_0.id=?
+]]></system-out>
+  </testcase>
+  <testcase name="contactsMatchRosterPolicyForEverySeededAccount" classname="com.flexisaf.secure_school_chat.RosterRoutingIntegrationTests" time="2.54">
+    <system-out><![CDATA[Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select r1_0.id,r1_0.name from role.roles r1_0 where r1_0.id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select r1_0.id,r1_0.name from role.roles r1_0 where r1_0.id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select r1_0.id,r1_0.name from role.roles r1_0 where r1_0.id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select r1_0.id,r1_0.name from role.roles r1_0 where r1_0.id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.is_active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from guardianlink.guardianlinks gl1_0,classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where gl1_0.parent_id=? and gl1_0.student_id=cm2_0.user_id and cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+]]></system-out>
+  </testcase>
+  <testcase name="inactiveClassDoesNotAuthorizeDirectMessages" classname="com.flexisaf.secure_school_chat.RosterRoutingIntegrationTests" time="0.074">
+    <system-out><![CDATA[Hibernate: select sc1_0.id,sc1_0.active,sc1_0.created_at,sc1_0.name,sc1_0.term from schoolclass.schoolclasses sc1_0 where sc1_0.name=? and sc1_0.term=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select r1_0.id,r1_0.name from role.roles r1_0 where r1_0.id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select r1_0.id,r1_0.name from role.roles r1_0 where r1_0.id=?
+Hibernate: update schoolclass.schoolclasses set active=?,name=?,term=? where id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+]]></system-out>
+  </testcase>
+  <testcase name="duplicateDirectMessageCreationReturnsTheExistingConversation" classname="com.flexisaf.secure_school_chat.RosterRoutingIntegrationTests" time="0.103">
+    <system-out><![CDATA[Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select a1_0.id,a1_0.created_at,a1_0.email,a1_0.is_active,a1_0.password_hash,a1_0.username from account.accounts a1_0 where a1_0.email=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select r1_0.id,r1_0.name from role.roles r1_0 where r1_0.id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select r1_0.id,r1_0.name from role.roles r1_0 where r1_0.id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select c1_0.id,c1_0.archived_at,c1_0.created_at,c1_0.direct_key,c1_0.title,c1_0.type from conversation.conversations c1_0 where c1_0.direct_key=? and c1_0.type=?
+Hibernate: insert into conversation.conversations (archived_at,created_at,direct_key,title,type,id) values (?,?,?,?,?,?)
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: insert into conversationparticipant.conversationparticipants (conversation_id,created_at,role,user_id,id) values (?,?,?,?,?)
+Hibernate: insert into conversationparticipant.conversationparticipants (conversation_id,created_at,role,user_id,id) values (?,?,?,?,?)
+Hibernate: select cp1_0.id,cp1_0.conversation_id,cp1_0.created_at,cp1_0.role,cp1_0.user_id from conversationparticipant.conversationparticipants cp1_0 where cp1_0.conversation_id=? order by cp1_0.created_at
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select ur1_0.id,ur1_0.role_id,ur1_0.user_id from userrole.userroles ur1_0 where ur1_0.user_id=?
+Hibernate: select case when count(cm1_0.id)>0 then true else false end from classmembership.classmemberships cm1_0 join schoolclass.schoolclasses sc1_0 on sc1_0.id=cm1_0.class_id,classmembership.classmemberships cm2_0 where cm1_0.class_id=cm2_0.class_id and cm1_0.user_id=? and cm2_0.user_id=? and cm1_0.role=? and cm2_0.role=? and sc1_0.active=true
+Hibernate: select c1_0.id,c1_0.archived_at,c1_0.created_at,c1_0.direct_key,c1_0.title,c1_0.type from conversation.conversations c1_0 where c1_0.direct_key=? and c1_0.type=?
+Hibernate: select cp1_0.id,cp1_0.conversation_id,cp1_0.created_at,cp1_0.role,cp1_0.user_id from conversationparticipant.conversationparticipants cp1_0 where cp1_0.conversation_id=? order by cp1_0.created_at
+]]></system-out>
+  </testcase>
+</testsuite>

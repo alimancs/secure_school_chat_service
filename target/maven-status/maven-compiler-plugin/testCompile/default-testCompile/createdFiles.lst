@@ -1,1 +1,3 @@
 com/flexisaf/secure_school_chat/SecureSchoolChatApplicationTests.class
+com/flexisaf/secure_school_chat/RosterRoutingIntegrationTests.class
+com/flexisaf/secure_school_chat/service/RosterDirectConversationPolicyTests.class

@@ -22,6 +22,12 @@ public class Conversation {
 
     @Column(nullable=false)
     private String title;
+
+    @Column(name="archived_at")
+    private Instant archivedAt;
+
+    @Column(name = "direct_key", length = 80)
+    private String directKey;
     
     protected Conversation(){};
     public Conversation(ConversationType type, String title) {
@@ -49,5 +55,21 @@ public class Conversation {
     }
     public void setTitle(String newTitle) {
         this.title=newTitle;
+    }
+
+    public Instant getArchivedAt() {
+        return archivedAt;
+    }
+
+    public void setArchivedAt(Instant archivedAt) {
+        this.archivedAt = archivedAt;
+    }
+
+    public String getDirectKey() {
+        return directKey;
+    }
+
+    public void setDirectKey(String directKey) {
+        this.directKey = directKey;
     }
 }

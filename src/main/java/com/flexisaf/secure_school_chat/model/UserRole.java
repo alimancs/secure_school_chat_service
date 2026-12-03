@@ -4,7 +4,12 @@ import jakarta.persistence.*;
 import java.util.UUID;
 
 @Entity
-@Table(name="userroles", schema="userrole")
+@Table(
+        name = "userroles",
+        schema = "userrole",
+        uniqueConstraints = @UniqueConstraint(
+                name = "uq_userroles_user_role",
+                columnNames = {"user_id", "role_id"}))
 public class UserRole {
 
     @Id

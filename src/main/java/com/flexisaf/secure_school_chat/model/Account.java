@@ -3,6 +3,8 @@ package com.flexisaf.secure_school_chat.model;
 import jakarta.persistence.*;
 import java.time.Instant;
 import java.util.UUID;
+import java.util.ArrayList;
+import java.util.List;
 import org.hibernate.annotations.CreationTimestamp;
 
 @Entity
@@ -22,6 +24,9 @@ public class  Account{
     private String username;
     private Boolean isActive = false;
     private String passwordHash;
+
+    @OneToMany(mappedBy="user", fetch=FetchType.LAZY)
+    private List<UserRole> userRoles = new ArrayList<>();
 
     public Account(){};
     public Account(String username, String email, String passwordHash) {
@@ -65,5 +70,9 @@ public class  Account{
     }
     public void setPasswordHash(String newPasswordHash) {
         this.passwordHash=newPasswordHash;
+    }
+
+    public List<Role> getRoles() {
+        return userRoles.stream().map(UserRole::getRole).toList();
     }
 }

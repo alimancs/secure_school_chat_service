@@ -14,7 +14,7 @@ public record AccountSummary(
                 a.getId(),
                 a.getUsername(),
                 a.getEmail(),
-                a.getIsActive()
+                Boolean.TRUE.equals(a.getIsActive())
         );
     }
 }
